@@ -118,4 +118,16 @@
 
     sections.forEach((sec) => navObserver.observe(sec));
   }
+
+  /* 5. Cursor Specular Sheen on Glass Cards (fine-pointer desktop only) */
+  const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (canHover && !prefersReducedMotion) {
+    document.querySelectorAll('.glass-card').forEach((card) => {
+      card.addEventListener('pointermove', (event) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${event.clientX - rect.left}px`);
+        card.style.setProperty('--my', `${event.clientY - rect.top}px`);
+      }, { passive: true });
+    });
+  }
 })();
