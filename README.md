@@ -1,17 +1,21 @@
-# 👋 Hi, I'm Praveen Ragavendra
+# Praveen Ragavendra B — Engineering Portfolio
 
-Welcome to my portfolio! This is my personal website showcasing my projects, skills, and experience.
+Personal portfolio website showcasing embedded systems, industrial IoT, smart energy, and applied Edge AI projects.
 
-## 🌐 Visit My Portfolio
-[https://praveenragavendra.github.io](https://praveenragavendra.github.io)
+## Live Site
+- [https://praveenragavendra.github.io](https://praveenragavendra.github.io)
 
-## 📫 Get In Touch
-- **Email:** [praveenragavendra12@gmail.com]
-- **LinkedIn:** [https://linkedin.com/praveenragavendra/
-- **GitHub:** [https://github.com/praveenragavendra](https://github.com/praveenragavendra)
+## Structure
+- `index.html` — Main portfolio landing page (Liquid Glass design with dark/light theme support)
+- `projects/` — Dedicated engineering case-study pages with system architecture diagrams
+- `assets/css/style.css` — Shared design system and responsive styles
+- `assets/js/main.js` — Theme toggle, accessible mobile navigation, and progressive scroll reveal
+- `Praveen_Ragavendra_resume.pdf` — Resume PDF
 
-## 📝 License
-This project is open source and available under the [MIT License](LICENSE).
+## Contact
+- **Email:** praveenragavendra12@gmail.com
+- **LinkedIn:** [linkedin.com/in/praveenragav](https://www.linkedin.com/in/praveenragav)
+- **GitHub:** [github.com/pravynragav](https://github.com/pravynragav)
 
 ---
-*Last updated: April 2026*
+*Last updated: November 2026*

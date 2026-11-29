@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Grid Forecasting Case Study | Praveen Ragavendra B</title>
+  <meta name="description" content="Smart Grid Demand Forecasting and Dynamic Load Balancing prototype using LSTM time-series prediction." />
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Case study navigation">
+      <a href="../index.html" class="brand-mark">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Praveen Ragavendra B</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../index.html#projects">All Projects</a></li>
+        <li><a href="../index.html#capabilities">Capabilities</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="../Praveen_Ragavendra_resume.pdf" download class="nav-resume">Resume PDF</a>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light mode" title="Toggle theme">
+          <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="case-hero">
+      <div class="container">
+        <a href="../index.html#projects" class="back-link">&larr; Back to Projects</a>
+        <div class="glass-card case-header-card">
+          <div class="project-meta-row">
+            <span class="status-badge status-badge--done">Completed Prototype</span>
+            <span class="project-date">Jul – Dec 2025</span>
+          </div>
+          <h1 class="case-title">Smart Grid Demand Forecasting &amp; Dynamic Load Balancing</h1>
+          <p class="section-subtitle">
+            Data-driven energy-system prototype combining LSTM demand prediction with rule-based dynamic load balancing logic.
+          </p>
+          <div class="tag-list">
+            <span class="tag">LSTM</span>
+            <span class="tag">Time-Series Data Pipeline</span>
+            <span class="tag">Energy Systems</span>
+            <span class="tag">Load Balancing Logic</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="glass-card case-diagram-card">
+          <svg viewBox="0 0 760 165" fill="none" role="img" aria-label="Pipeline from historical load dataset into LSTM demand forecasting model and dynamic load balancing workflow">
+            <rect x="24" y="36" width="186" height="92" rx="14" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(56,189,248,0.08)"/>
+            <text x="117" y="68" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Load Telemetry</text>
+            <text x="117" y="90" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="10.5">Historical Demand Series</text>
+            <text x="117" y="107" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="9.5">Windowed Features</text>
+
+            <path d="M216 82h64" stroke="#38bdf8" stroke-width="2"/>
+            <rect x="286" y="36" width="192" height="92" rx="14" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(45,212,191,0.08)"/>
+            <text x="382" y="68" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">LSTM Predictor</text>
+            <text x="382" y="90" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="10.5">Short-Term Load Curve</text>
+            <text x="382" y="107" text-anchor="middle" fill="#2dd4bf" font-family="JetBrains Mono, monospace" font-size="9.5">Peak Window Detection</text>
+
+            <path d="M484 82h64" stroke="#2dd4bf" stroke-width="2"/>
+            <rect x="554" y="36" width="182" height="92" rx="14" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" fill="rgba(255,255,255,0.05)"/>
+            <text x="645" y="68" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Load Balancing</text>
+            <text x="645" y="90" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="10.5">Priority Shedding Logic</text>
+            <text x="645" y="107" text-anchor="middle" fill="#2dd4bf" font-family="JetBrains Mono, monospace" font-size="9.5">Feeder Redistribution</text>
+          </svg>
+        </div>
+
+        <div class="case-grid">
+          <div class="glass-card case-block">
+            <h2>Problem &amp; Context</h2>
+            <p>Distribution feeders experience sharp peak demand windows that stress transformers and degrade power quality. Forecasting short-term demand enables proactive load redistribution before overload conditions occur.</p>
+          </div>
+
+          <div class="glass-card case-block">
+            <h2>Architecture &amp; Approach</h2>
+            <ul>
+              <li>Structured a time-series preprocessing pipeline feeding an LSTM forecasting model for short-term demand estimation.</li>
+              <li>Defined priority-based dynamic load balancing logic to shift or shed non-critical loads during predicted peak windows.</li>
+            </ul>
+          </div>
+
+          <div class="glass-card case-block case-block--full">
+            <h2>Prototype Stage</h2>
+            <p>Completed as a functional prototype in December 2025, establishing the forecasting workflow and load-balancing decision logic that informed subsequent final-year work in single-point NILM energy disaggregation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Praveen Ragavendra B &middot; <a href="../index.html#projects" style="color:var(--accent);">Back to Portfolio</a></p>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

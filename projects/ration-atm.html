@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ration ATM Case Study | Praveen Ragavendra B</title>
+  <meta name="description" content="Dual-ESP32 Intelligent Ration Distribution System (Ration ATM) with RFID authentication, ESP-NOW control, and closed-loop HX711 dispensing." />
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Case study navigation">
+      <a href="../index.html" class="brand-mark">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Praveen Ragavendra B</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../index.html#projects">All Projects</a></li>
+        <li><a href="../index.html#capabilities">Capabilities</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="../Praveen_Ragavendra_resume.pdf" download class="nav-resume">Resume PDF</a>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light mode" title="Toggle theme">
+          <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="case-hero">
+      <div class="container">
+        <a href="../index.html#projects" class="back-link">&larr; Back to Projects</a>
+        <div class="glass-card case-header-card">
+          <div class="project-meta-row">
+            <span class="status-badge status-badge--done">Completed Mini-Project</span>
+            <span class="project-date">May 2025</span>
+          </div>
+          <h1 class="case-title">IoT &amp; Edge-AI Enabled Intelligent Ration Distribution System (Ration ATM)</h1>
+          <p class="section-subtitle">
+            Self-service ration dispensing prototype engineered to automate beneficiary authentication, closed-loop weighing, and transparent local transaction logging.
+          </p>
+          <div class="tag-list">
+            <span class="tag">Dual ESP32</span>
+            <span class="tag">MFRC522 RFID</span>
+            <span class="tag">HX711 + Load Cell</span>
+            <span class="tag">Servo Actuation</span>
+            <span class="tag">ESP-NOW</span>
+            <span class="tag">Wi-Fi AP + SPIFFS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="glass-card case-diagram-card">
+          <svg viewBox="0 0 760 170" fill="none" role="img" aria-label="System architecture showing Master ESP32 communicating over ESP-NOW with Slave ESP32 for closed-loop dispensing">
+            <rect x="20" y="34" width="210" height="102" rx="14" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(56,189,248,0.08)"/>
+            <text x="125" y="64" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Master ESP32</text>
+            <text x="125" y="86" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="11">MFRC522 RFID Auth</text>
+            <text x="125" y="103" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="11">Keypad / Display UI</text>
+            <text x="125" y="120" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="10">SPIFFS + Wi-Fi AP Web UI</text>
+
+            <path d="M236 85h96" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
+            <text x="284" y="73" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="10.5">ESP-NOW</text>
+            <text x="284" y="102" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="Inter, sans-serif" font-size="9.5">Target Quota &amp; Status</text>
+
+            <rect x="338" y="34" width="210" height="102" rx="14" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(45,212,191,0.08)"/>
+            <text x="443" y="64" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Slave ESP32</text>
+            <text x="443" y="86" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="11">HX711 + Load Cell Feedback</text>
+            <text x="443" y="103" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="11">Servo Hopper Valve Control</text>
+            <text x="443" y="120" text-anchor="middle" fill="#2dd4bf" font-family="JetBrains Mono, monospace" font-size="10">Closed-Loop Cutoff</text>
+
+            <path d="M554 85h42" stroke="#2dd4bf" stroke-width="2"/>
+            <rect x="602" y="42" width="138" height="86" rx="14" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" fill="rgba(255,255,255,0.05)"/>
+            <text x="671" y="72" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">~99.2%</text>
+            <text x="671" y="92" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="Inter, sans-serif" font-size="10.5">Avg. Accuracy</text>
+            <text x="671" y="110" text-anchor="middle" fill="#2dd4bf" font-family="JetBrains Mono, monospace" font-size="10">15–20s / txn</text>
+          </svg>
+        </div>
+
+        <div class="case-grid">
+          <div class="glass-card case-block">
+            <h2>Problem &amp; Objective</h2>
+            <p>Manual public distribution workflows suffer from weighing discrepancies, slow queues, and manual ledger errors. The goal was an automated, tamper-resistant dispenser with real-time weight feedback and local digital audit logs.</p>
+          </div>
+
+          <div class="glass-card case-block">
+            <h2>Dual-Node Architecture</h2>
+            <p>Splitting control across two ESP32 boards decouples user authentication and web serving (Master) from latency-sensitive load-cell sampling and servo actuation (Slave) via peer-to-peer ESP-NOW.</p>
+          </div>
+
+          <div class="glass-card case-block">
+            <h2>Implementation Highlights</h2>
+            <ul>
+              <li>Beneficiary verification via MFRC522 RFID tag and keypad/display prompts.</li>
+              <li>Real-time HX711 weight polling driving closed-loop servo cutoff at target weight.</li>
+              <li>Local transaction persistence in SPIFFS served over an embedded Wi-Fi AP dashboard.</li>
+            </ul>
+          </div>
+
+          <div class="glass-card case-block">
+            <h2>Reported Results &amp; Scope</h2>
+            <ul>
+              <li>Final project report (May 2025) records ~99.2% average weighing accuracy in prototype trials.</li>
+              <li>End-to-end dispensing cycle completed in 15–20 seconds per transaction.</li>
+              <li>Future extension: cloud synchronization and tamper-alert telemetry over cellular/Wi-Fi.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Praveen Ragavendra B &middot; <a href="../index.html#projects" style="color:var(--accent);">Back to Portfolio</a></p>
+    </div>
+  </footer>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
