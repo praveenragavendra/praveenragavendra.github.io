@@ -1,12 +1,13 @@
 /* ==========================================================================
-   Praveen Ragavendra B — Portfolio Interactions
+   Praveen Ragavendra B — Portfolio Interactions (Parallax, Stagger, Theme)
    ========================================================================== */
 
 (function () {
   const root = document.documentElement;
   root.classList.add('js-ready');
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* 1. Light / Dark Theme Toggle */
+  /* 1. Light / Dark Monochrome Theme Toggle */
   const STORAGE_KEY = 'portfolio-theme';
   const themeToggle = document.getElementById('themeToggle');
   const sunIcon = document.getElementById('themeIconSun');
@@ -70,10 +71,15 @@
     });
   }
 
-  /* 3. Progressive Scroll Reveal (Respects prefers-reduced-motion) */
-  const revealNodes = document.querySelectorAll('.reveal');
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* 3. Staggered Scroll Reveal (Respects prefers-reduced-motion) */
+  document.querySelectorAll('.stagger-group').forEach((group) => {
+    const items = group.querySelectorAll(':scope > .reveal');
+    items.forEach((item, index) => {
+      item.style.setProperty('--stagger-delay', `${Math.min(index * 85, 340)}ms`);
+    });
+  });
 
+  const revealNodes = document.querySelectorAll('.reveal');
   if (prefersReducedMotion || !('IntersectionObserver' in window)) {
     revealNodes.forEach((node) => node.classList.add('is-visible'));
   } else {
@@ -119,7 +125,29 @@
     sections.forEach((sec) => navObserver.observe(sec));
   }
 
-  /* 5. Cursor Specular Sheen on Glass Cards (fine-pointer desktop only) */
+  /* 5. Lightweight GPU Scroll Parallax */
+  const parallaxNodes = Array.from(document.querySelectorAll('[data-parallax]'));
+  if (parallaxNodes.length && !prefersReducedMotion) {
+    let ticking = false;
+    const updateParallax = () => {
+      const scrollY = window.scrollY;
+      parallaxNodes.forEach((el) => {
+        const speed = parseFloat(el.getAttribute('data-parallax')) || 0;
+        const offset = Math.round(scrollY * speed * 10) / 10;
+        el.style.transform = `translate3d(0, ${offset}px, 0)`;
+      });
+      ticking = false;
+    };
+
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        window.requestAnimationFrame(updateParallax);
+        ticking = true;
+      }
+    }, { passive: true });
+  }
+
+  /* 6. Interactive Monochrome Glass Glow on Hover */
   const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   if (canHover && !prefersReducedMotion) {
     document.querySelectorAll('.glass-card').forEach((card) => {

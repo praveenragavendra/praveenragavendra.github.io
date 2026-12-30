@@ -8,14 +8,15 @@
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/style.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="ambient-bg" aria-hidden="true">
-    <div class="ambient-orb ambient-orb--1"></div>
-    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-silk" data-parallax="0.12"></div>
+    <div class="ambient-orb ambient-orb--1" data-parallax="0.08"></div>
+    <div class="ambient-orb ambient-orb--2" data-parallax="-0.06"></div>
   </div>
 
   <header class="site-header">
@@ -31,7 +32,7 @@
       </ul>
       <div class="nav-actions">
         <a href="../Praveen_Ragavendra_resume.pdf" download class="nav-resume">Resume PDF</a>
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light mode" title="Toggle theme">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light mode" title="Toggle monochrome theme">
           <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
@@ -50,10 +51,10 @@
         <a href="../index.html#projects" class="back-link">&larr; Back to Projects</a>
         <div class="glass-card case-header-card">
           <div class="project-meta-row">
-            <span class="status-badge status-badge--done">Completed · Final-Year Project</span>
+            <span class="status-badge">Completed &middot; Final-Year Project</span>
             <span class="project-date">2026</span>
           </div>
-          <h1 class="case-title">Edge-AI NILM for Appliance-Level Energy Disaggregation</h1>
+          <h1 class="case-title">Edge-AI NILM for <em>Appliance-Level</em> Energy Disaggregation</h1>
           <p class="section-subtitle">
             Single-point non-intrusive load monitoring platform that estimates individual appliance activity and energy contribution from aggregate voltage and current signals.
           </p>
@@ -72,43 +73,43 @@
       <div class="container">
         <div class="glass-card case-diagram-card">
           <svg viewBox="0 0 760 170" fill="none" role="img" aria-label="NILM pipeline from single-point V/I sensing through electrical feature extraction and edge inference to appliance breakdown dashboard">
-            <rect x="20" y="38" width="160" height="94" rx="14" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(56,189,248,0.08)"/>
-            <text x="100" y="72" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700">V / I Front-End</text>
-            <text x="100" y="94" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="10.5">Aggregate Mains</text>
-            <text x="100" y="111" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="9.5">Single-Point Tap</text>
+            <rect x="20" y="38" width="160" height="94" rx="14" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
+            <text x="100" y="72" text-anchor="middle" fill="currentColor" font-family="Instrument Serif, serif" font-size="18">V / I Front-End</text>
+            <text x="100" y="94" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="Inter, sans-serif" font-size="10.5">Aggregate Mains</text>
+            <text x="100" y="111" text-anchor="middle" fill="currentColor" fill-opacity="0.88" font-family="JetBrains Mono, monospace" font-size="9.5">Single-Point Tap</text>
 
-            <path d="M186 85h34" stroke="#38bdf8" stroke-width="2"/>
-            <rect x="226" y="38" width="165" height="94" rx="14" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(45,212,191,0.08)"/>
-            <text x="308" y="72" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700">Feature Extraction</text>
-            <text x="308" y="94" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="10.5">RMS, Real Power &amp; ΔP</text>
-            <text x="308" y="111" text-anchor="middle" fill="#2dd4bf" font-family="JetBrains Mono, monospace" font-size="9.5">ESP32 Sampling</text>
+            <path d="M186 85h34" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.6"/>
+            <rect x="226" y="38" width="165" height="94" rx="14" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
+            <text x="308" y="72" text-anchor="middle" fill="currentColor" font-family="Instrument Serif, serif" font-size="18">Feature Extraction</text>
+            <text x="308" y="94" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="Inter, sans-serif" font-size="10.5">RMS, Real Power &amp; ΔP</text>
+            <text x="308" y="111" text-anchor="middle" fill="currentColor" fill-opacity="0.88" font-family="JetBrains Mono, monospace" font-size="9.5">ESP32 Sampling</text>
 
-            <path d="M397 85h34" stroke="#2dd4bf" stroke-width="2"/>
-            <rect x="437" y="38" width="155" height="94" rx="14" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(56,189,248,0.08)"/>
-            <text x="514" y="72" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-size="12.5" font-weight="700">Edge Inference</text>
-            <text x="514" y="94" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="10.5">Compact Classifier</text>
-            <text x="514" y="111" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="9.5">DT / RF / SVM</text>
+            <path d="M397 85h34" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.6"/>
+            <rect x="437" y="38" width="155" height="94" rx="14" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
+            <text x="514" y="72" text-anchor="middle" fill="currentColor" font-family="Instrument Serif, serif" font-size="18">Edge Inference</text>
+            <text x="514" y="94" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="Inter, sans-serif" font-size="10.5">Compact Classifier</text>
+            <text x="514" y="111" text-anchor="middle" fill="currentColor" fill-opacity="0.88" font-family="JetBrains Mono, monospace" font-size="9.5">DT / RF / SVM</text>
 
-            <path d="M598 85h32" stroke="#2dd4bf" stroke-width="2"/>
-            <rect x="636" y="38" width="106" height="94" rx="14" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" fill="rgba(255,255,255,0.05)"/>
-            <text x="689" y="72" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">Dashboard</text>
-            <text x="689" y="94" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="10">Appliance State</text>
-            <text x="689" y="111" text-anchor="middle" fill="#2dd4bf" font-family="Inter, sans-serif" font-size="10">&amp; Usage Alerts</text>
+            <path d="M598 85h32" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.6"/>
+            <rect x="636" y="38" width="106" height="94" rx="14" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.4" fill="rgba(255,255,255,0.06)"/>
+            <text x="689" y="72" text-anchor="middle" fill="currentColor" font-family="Instrument Serif, serif" font-size="17">Dashboard</text>
+            <text x="689" y="94" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="Inter, sans-serif" font-size="10">Appliance State</text>
+            <text x="689" y="111" text-anchor="middle" fill="currentColor" fill-opacity="0.88" font-family="Inter, sans-serif" font-size="10">&amp; Usage Alerts</text>
           </svg>
         </div>
 
-        <div class="case-grid">
-          <div class="glass-card case-block">
+        <div class="case-grid stagger-group">
+          <div class="glass-card case-block reveal">
             <h2>Problem &amp; Motivation</h2>
             <p>Sub-metering every electrical outlet is expensive and intrusive. Non-Intrusive Load Monitoring (NILM) infers appliance-level operation and consumption patterns from a single upstream measurement point.</p>
           </div>
 
-          <div class="glass-card case-block">
+          <div class="glass-card case-block reveal">
             <h2>Signal &amp; Feature Pipeline</h2>
             <p>Aggregate voltage and current waveforms are acquired via an ESP32-based measurement stage to compute RMS values, power signatures, and switching step features for downstream classification.</p>
           </div>
 
-          <div class="glass-card case-block">
+          <div class="glass-card case-block reveal">
             <h2>Model &amp; Edge Integration</h2>
             <ul>
               <li>Constructed a labelled local appliance signature dataset for supervised benchmarking.</li>
@@ -117,7 +118,7 @@
             </ul>
           </div>
 
-          <div class="glass-card case-block">
+          <div class="glass-card case-block reveal">
             <h2>Engineering Takeaways</h2>
             <ul>
               <li>Demonstrated end-to-end integration from analog sensing front-end to edge classification.</li>
@@ -131,7 +132,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Praveen Ragavendra B &middot; <a href="../index.html#projects" style="color:var(--accent);">Back to Portfolio</a></p>
+      <p>&copy; 2026 Praveen Ragavendra B &middot; <a href="../index.html#projects" style="text-decoration:underline;">Back to Portfolio</a></p>
     </div>
   </footer>
   <script src="../assets/js/main.js"></script>

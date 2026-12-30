@@ -8,14 +8,15 @@
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/style.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="ambient-bg" aria-hidden="true">
-    <div class="ambient-orb ambient-orb--1"></div>
-    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-silk" data-parallax="0.12"></div>
+    <div class="ambient-orb ambient-orb--1" data-parallax="0.08"></div>
+    <div class="ambient-orb ambient-orb--2" data-parallax="-0.06"></div>
   </div>
 
   <header class="site-header">
@@ -31,7 +32,7 @@
       </ul>
       <div class="nav-actions">
         <a href="../Praveen_Ragavendra_resume.pdf" download class="nav-resume">Resume PDF</a>
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light mode" title="Toggle theme">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light mode" title="Toggle monochrome theme">
           <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
@@ -50,10 +51,10 @@
         <a href="../index.html#projects" class="back-link">&larr; Back to Projects</a>
         <div class="glass-card case-header-card">
           <div class="project-meta-row">
-            <span class="status-badge status-badge--done">Completed Prototype</span>
+            <span class="status-badge">Completed Prototype</span>
             <span class="project-date">Jan – May 2025</span>
           </div>
-          <h1 class="case-title">AI-Integrated RFID-Based Smart Health Monitoring &amp; Queue Management</h1>
+          <h1 class="case-title">AI-Integrated RFID-Based <em>Smart Health</em> Monitoring &amp; Queue Management</h1>
           <p class="section-subtitle">
             Hardware-to-backend patient check-in and clinical queue workflow developed during a 24-hour hackathon and refined into a working prototype.
           </p>
@@ -72,34 +73,34 @@
       <div class="container">
         <div class="glass-card case-diagram-card">
           <svg viewBox="0 0 760 165" fill="none" role="img" aria-label="Architecture from RFID patient scan on ESP32 over HTTP and MQTT to backend API and patient queue dashboard">
-            <rect x="24" y="36" width="180" height="92" rx="14" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(56,189,248,0.08)"/>
-            <text x="114" y="68" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">ESP32 + RFID</text>
-            <text x="114" y="90" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="10.5">Patient Tag Scan</text>
-            <text x="114" y="107" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="9.5">ID + Vitals Payload</text>
+            <rect x="24" y="36" width="180" height="92" rx="14" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
+            <text x="114" y="68" text-anchor="middle" fill="currentColor" font-family="Instrument Serif, serif" font-size="18">ESP32 + RFID</text>
+            <text x="114" y="90" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="Inter, sans-serif" font-size="10.5">Patient Tag Scan</text>
+            <text x="114" y="107" text-anchor="middle" fill="currentColor" fill-opacity="0.88" font-family="JetBrains Mono, monospace" font-size="9.5">ID + Vitals Payload</text>
 
-            <path d="M210 82h78" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
-            <text x="249" y="70" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="10">HTTP / MQTT</text>
+            <path d="M210 82h78" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.6" stroke-dasharray="5 4"/>
+            <text x="249" y="70" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10">HTTP / MQTT</text>
 
-            <rect x="294" y="36" width="200" height="92" rx="14" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(45,212,191,0.08)"/>
-            <text x="394" y="68" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Backend Service</text>
-            <text x="394" y="90" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="10.5">Patient History Lookup</text>
-            <text x="394" y="107" text-anchor="middle" fill="#2dd4bf" font-family="JetBrains Mono, monospace" font-size="9.5">Queue State Engine</text>
+            <rect x="294" y="36" width="200" height="92" rx="14" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
+            <text x="394" y="68" text-anchor="middle" fill="currentColor" font-family="Instrument Serif, serif" font-size="18">Backend Service</text>
+            <text x="394" y="90" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="Inter, sans-serif" font-size="10.5">Patient History Lookup</text>
+            <text x="394" y="107" text-anchor="middle" fill="currentColor" fill-opacity="0.88" font-family="JetBrains Mono, monospace" font-size="9.5">Queue State Engine</text>
 
-            <path d="M500 82h48" stroke="#2dd4bf" stroke-width="2"/>
-            <rect x="554" y="36" width="182" height="92" rx="14" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" fill="rgba(255,255,255,0.05)"/>
-            <text x="645" y="68" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Clinician View</text>
-            <text x="645" y="90" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="10.5">Live Queue &amp; Records</text>
-            <text x="645" y="107" text-anchor="middle" fill="#2dd4bf" font-family="JetBrains Mono, monospace" font-size="9.5">7th Place · IEEE</text>
+            <path d="M500 82h48" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.6"/>
+            <rect x="554" y="36" width="182" height="92" rx="14" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.4" fill="rgba(255,255,255,0.06)"/>
+            <text x="645" y="68" text-anchor="middle" fill="currentColor" font-family="Instrument Serif, serif" font-size="18">Clinician View</text>
+            <text x="645" y="90" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="Inter, sans-serif" font-size="10.5">Live Queue &amp; Records</text>
+            <text x="645" y="107" text-anchor="middle" fill="currentColor" fill-opacity="0.88" font-family="JetBrains Mono, monospace" font-size="9.5">7th Place &middot; IEEE</text>
           </svg>
         </div>
 
-        <div class="case-grid">
-          <div class="glass-card case-block">
+        <div class="case-grid stagger-group">
+          <div class="glass-card case-block reveal">
             <h2>Problem &amp; Role</h2>
             <p>Outpatient clinics often lose time matching paper records and managing triage queues manually. As Software Lead, I owned the ESP32-to-backend communication stack, database schema, and retrieval workflow.</p>
           </div>
 
-          <div class="glass-card case-block">
+          <div class="glass-card case-block reveal">
             <h2>System Workflow</h2>
             <ul>
               <li>Scanning a patient's RFID card on the ESP32 unit triggers an immediate HTTP/MQTT payload to the backend.</li>
@@ -107,7 +108,7 @@
             </ul>
           </div>
 
-          <div class="glass-card case-block case-block--full">
+          <div class="glass-card case-block case-block--full reveal">
             <h2>Recognition &amp; Outcome</h2>
             <p>Demonstrated live hardware-software integration during the 24-hour IEEE Hack the Horizon Hackathon (KPR College, Coimbatore), securing 7th place, and subsequently refined the backend retrieval logic through May 2025.</p>
           </div>
@@ -118,7 +119,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Praveen Ragavendra B &middot; <a href="../index.html#projects" style="color:var(--accent);">Back to Portfolio</a></p>
+      <p>&copy; 2026 Praveen Ragavendra B &middot; <a href="../index.html#projects" style="text-decoration:underline;">Back to Portfolio</a></p>
     </div>
   </footer>
   <script src="../assets/js/main.js"></script>

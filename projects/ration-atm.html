@@ -8,14 +8,15 @@
   <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/style.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="ambient-bg" aria-hidden="true">
-    <div class="ambient-orb ambient-orb--1"></div>
-    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-silk" data-parallax="0.12"></div>
+    <div class="ambient-orb ambient-orb--1" data-parallax="0.08"></div>
+    <div class="ambient-orb ambient-orb--2" data-parallax="-0.06"></div>
   </div>
 
   <header class="site-header">
@@ -31,7 +32,7 @@
       </ul>
       <div class="nav-actions">
         <a href="../Praveen_Ragavendra_resume.pdf" download class="nav-resume">Resume PDF</a>
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light mode" title="Toggle theme">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light mode" title="Toggle monochrome theme">
           <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
@@ -50,10 +51,10 @@
         <a href="../index.html#projects" class="back-link">&larr; Back to Projects</a>
         <div class="glass-card case-header-card">
           <div class="project-meta-row">
-            <span class="status-badge status-badge--done">Completed Mini-Project</span>
+            <span class="status-badge">Completed Mini-Project</span>
             <span class="project-date">May 2025</span>
           </div>
-          <h1 class="case-title">IoT &amp; Edge-AI Enabled Intelligent Ration Distribution System (Ration ATM)</h1>
+          <h1 class="case-title">IoT &amp; Edge-AI Enabled Intelligent Ration Distribution System <em>(Ration ATM)</em></h1>
           <p class="section-subtitle">
             Self-service ration dispensing prototype engineered to automate beneficiary authentication, closed-loop weighing, and transparent local transaction logging.
           </p>
@@ -73,42 +74,42 @@
       <div class="container">
         <div class="glass-card case-diagram-card">
           <svg viewBox="0 0 760 170" fill="none" role="img" aria-label="System architecture showing Master ESP32 communicating over ESP-NOW with Slave ESP32 for closed-loop dispensing">
-            <rect x="20" y="34" width="210" height="102" rx="14" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(56,189,248,0.08)"/>
-            <text x="125" y="64" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Master ESP32</text>
-            <text x="125" y="86" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="11">MFRC522 RFID Auth</text>
-            <text x="125" y="103" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="11">Keypad / Display UI</text>
-            <text x="125" y="120" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="10">SPIFFS + Wi-Fi AP Web UI</text>
+            <rect x="20" y="34" width="210" height="102" rx="14" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
+            <text x="125" y="64" text-anchor="middle" fill="currentColor" font-family="Instrument Serif, serif" font-size="18">Master ESP32</text>
+            <text x="125" y="88" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="Inter, sans-serif" font-size="11">MFRC522 RFID Auth</text>
+            <text x="125" y="105" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="Inter, sans-serif" font-size="11">Keypad / Display UI</text>
+            <text x="125" y="122" text-anchor="middle" fill="currentColor" fill-opacity="0.9" font-family="JetBrains Mono, monospace" font-size="10">SPIFFS + Wi-Fi AP Web UI</text>
 
-            <path d="M236 85h96" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4"/>
-            <text x="284" y="73" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="10.5">ESP-NOW</text>
-            <text x="284" y="102" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="Inter, sans-serif" font-size="9.5">Target Quota &amp; Status</text>
+            <path d="M236 85h96" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.6" stroke-dasharray="5 4"/>
+            <text x="284" y="73" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10.5">ESP-NOW</text>
+            <text x="284" y="102" text-anchor="middle" fill="currentColor" fill-opacity="0.58" font-family="Inter, sans-serif" font-size="9.5">Target Quota &amp; Status</text>
 
-            <rect x="338" y="34" width="210" height="102" rx="14" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(45,212,191,0.08)"/>
-            <text x="443" y="64" text-anchor="middle" fill="currentColor" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700">Slave ESP32</text>
-            <text x="443" y="86" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="11">HX711 + Load Cell Feedback</text>
-            <text x="443" y="103" text-anchor="middle" fill="currentColor" fill-opacity="0.72" font-family="Inter, sans-serif" font-size="11">Servo Hopper Valve Control</text>
-            <text x="443" y="120" text-anchor="middle" fill="#2dd4bf" font-family="JetBrains Mono, monospace" font-size="10">Closed-Loop Cutoff</text>
+            <rect x="338" y="34" width="210" height="102" rx="14" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
+            <text x="443" y="64" text-anchor="middle" fill="currentColor" font-family="Instrument Serif, serif" font-size="18">Slave ESP32</text>
+            <text x="443" y="88" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="Inter, sans-serif" font-size="11">HX711 + Load Cell Feedback</text>
+            <text x="443" y="105" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="Inter, sans-serif" font-size="11">Servo Hopper Valve Control</text>
+            <text x="443" y="122" text-anchor="middle" fill="currentColor" fill-opacity="0.9" font-family="JetBrains Mono, monospace" font-size="10">Closed-Loop Cutoff</text>
 
-            <path d="M554 85h42" stroke="#2dd4bf" stroke-width="2"/>
-            <rect x="602" y="42" width="138" height="86" rx="14" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" fill="rgba(255,255,255,0.05)"/>
-            <text x="671" y="72" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="15" font-weight="700">~99.2%</text>
-            <text x="671" y="92" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="Inter, sans-serif" font-size="10.5">Avg. Accuracy</text>
-            <text x="671" y="110" text-anchor="middle" fill="#2dd4bf" font-family="JetBrains Mono, monospace" font-size="10">15–20s / txn</text>
+            <path d="M554 85h42" stroke="currentColor" stroke-opacity="0.6" stroke-width="1.6"/>
+            <rect x="602" y="42" width="138" height="86" rx="14" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.4" fill="rgba(255,255,255,0.06)"/>
+            <text x="671" y="74" text-anchor="middle" fill="currentColor" font-family="Instrument Serif, serif" font-size="22">~99.2%</text>
+            <text x="671" y="94" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="Inter, sans-serif" font-size="10.5">Avg. Accuracy</text>
+            <text x="671" y="112" text-anchor="middle" fill="currentColor" fill-opacity="0.85" font-family="JetBrains Mono, monospace" font-size="10">15–20s / txn</text>
           </svg>
         </div>
 
-        <div class="case-grid">
-          <div class="glass-card case-block">
+        <div class="case-grid stagger-group">
+          <div class="glass-card case-block reveal">
             <h2>Problem &amp; Objective</h2>
             <p>Manual public distribution workflows suffer from weighing discrepancies, slow queues, and manual ledger errors. The goal was an automated, tamper-resistant dispenser with real-time weight feedback and local digital audit logs.</p>
           </div>
 
-          <div class="glass-card case-block">
+          <div class="glass-card case-block reveal">
             <h2>Dual-Node Architecture</h2>
             <p>Splitting control across two ESP32 boards decouples user authentication and web serving (Master) from latency-sensitive load-cell sampling and servo actuation (Slave) via peer-to-peer ESP-NOW.</p>
           </div>
 
-          <div class="glass-card case-block">
+          <div class="glass-card case-block reveal">
             <h2>Implementation Highlights</h2>
             <ul>
               <li>Beneficiary verification via MFRC522 RFID tag and keypad/display prompts.</li>
@@ -117,7 +118,7 @@
             </ul>
           </div>
 
-          <div class="glass-card case-block">
+          <div class="glass-card case-block reveal">
             <h2>Reported Results &amp; Scope</h2>
             <ul>
               <li>Final project report (May 2025) records ~99.2% average weighing accuracy in prototype trials.</li>
@@ -132,7 +133,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Praveen Ragavendra B &middot; <a href="../index.html#projects" style="color:var(--accent);">Back to Portfolio</a></p>
+      <p>&copy; 2026 Praveen Ragavendra B &middot; <a href="../index.html#projects" style="text-decoration:underline;">Back to Portfolio</a></p>
     </div>
   </footer>
   <script src="../assets/js/main.js"></script>

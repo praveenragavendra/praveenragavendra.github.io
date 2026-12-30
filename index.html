@@ -15,7 +15,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/style.css" />
 
   <!-- Google tag (gtag.js) -->
@@ -31,9 +31,9 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <div class="ambient-bg" aria-hidden="true">
-    <div class="ambient-orb ambient-orb--1"></div>
-    <div class="ambient-orb ambient-orb--2"></div>
-    <div class="ambient-orb ambient-orb--3"></div>
+    <div class="ambient-silk" data-parallax="0.12"></div>
+    <div class="ambient-orb ambient-orb--1" data-parallax="0.08"></div>
+    <div class="ambient-orb ambient-orb--2" data-parallax="-0.06"></div>
   </div>
 
   <!-- Navigation -->
@@ -55,7 +55,7 @@
 
       <div class="nav-actions">
         <a href="Praveen_Ragavendra_resume.pdf" download class="nav-resume">Resume PDF</a>
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light mode" title="Toggle light/dark theme">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to light mode" title="Toggle monochrome theme">
           <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
@@ -86,89 +86,115 @@
   </div>
 
   <main id="main-content">
-    <!-- Hero -->
-    <section class="hero" id="top">
+    <!-- Full-Bleed Hero Stage -->
+    <section class="hero-fullbleed" id="top">
+      <div class="hero-glow-halo" aria-hidden="true" data-parallax="0.1"></div>
+      <div class="hero-watermark" aria-hidden="true" data-parallax="-0.12">EEE / 27</div>
+
       <div class="container">
-        <div class="glass-card hero-shell">
+        <div class="hero-content">
           <div class="hero-eyebrow">
             <span class="hero-eyebrow-dot" aria-hidden="true"></span>
-            <span>B.E. Electrical &amp; Electronics Engineering · Class of 2027</span>
+            <span>B.E. Electrical &amp; Electronics Engineering &middot; Class of 2027</span>
           </div>
 
-          <h1 class="hero-name">Praveen Ragavendra B</h1>
+          <h1 class="hero-name">
+            Praveen<br />
+            <em>Ragavendra B</em>
+          </h1>
           <p class="hero-role">Embedded Systems &bull; Industrial IoT &bull; Smart Energy &bull; Edge AI</p>
           <p class="hero-summary">
-            Final-year Electrical &amp; Electronics Engineering student building practical systems that connect hardware, embedded control, and software — from dual-ESP32 automation to appliance-level energy monitoring.
+            Final-year Electrical &amp; Electronics Engineering student building quiet, reliable systems that bridge physical hardware, embedded control, and software — from dual-ESP32 automation to appliance-level energy monitoring.
           </p>
 
           <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#projects" class="btn btn-primary">Explore Case Studies</a>
             <a href="Praveen_Ragavendra_resume.pdf" download class="btn btn-glass">Download Resume</a>
             <a href="https://www.linkedin.com/in/praveenragav" target="_blank" rel="noopener noreferrer" class="btn btn-glass">LinkedIn</a>
-          </div>
-
-          <div class="hero-metrics">
-            <div class="metric-item">
-              <span class="metric-value">8.06 / 10</span>
-              <span class="metric-label">Current GPA (B.E. EEE)</span>
-            </div>
-            <div class="metric-item">
-              <span class="metric-value">4</span>
-              <span class="metric-label">Featured Case Studies</span>
-            </div>
-            <div class="metric-item">
-              <span class="metric-value">Top 30 / 250</span>
-              <span class="metric-label">SIH 2024 Shortlist</span>
-            </div>
-            <div class="metric-item">
-              <span class="metric-value">5</span>
-              <span class="metric-label">Verified Certifications</span>
-            </div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- Overlapping Glass Metrics Card -->
+    <div class="container hero-overlap-wrap">
+      <div class="glass-card hero-metrics-card stagger-group">
+        <div class="metric-item reveal">
+          <span class="metric-value">8.06 / 10</span>
+          <span class="metric-label">Current GPA (B.E. EEE)</span>
+        </div>
+        <div class="metric-item reveal">
+          <span class="metric-value">04</span>
+          <span class="metric-label">Featured Case Studies</span>
+        </div>
+        <div class="metric-item reveal">
+          <span class="metric-value">Top 30 / 250</span>
+          <span class="metric-label">SIH 2024 Shortlist</span>
+        </div>
+        <div class="metric-item reveal">
+          <span class="metric-value">05</span>
+          <span class="metric-label">Verified Certifications</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full-Bleed Architectural Discipline Strip -->
+    <div class="full-bleed-band marquee-strip" style="margin-top: 4.5rem;">
+      <div class="container">
+        <div class="discipline-row">
+          <span>01 / Embedded Firmware</span>
+          <span>02 / Industrial IoT</span>
+          <span>03 / Smart Energy &amp; NILM</span>
+          <span>04 / Edge ML Inference</span>
+        </div>
+      </div>
+    </div>
+
     <!-- About -->
     <section class="section" id="about">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-eyebrow">About</span>
-          <h2 class="section-title">Hardware-First Engineering With Applied Intelligence</h2>
+          <span class="section-eyebrow">01 &mdash; Profile</span>
+          <h2 class="section-title">Hardware-first engineering with <em>applied intelligence.</em></h2>
         </div>
 
-        <div class="about-grid">
+        <div class="about-grid stagger-group">
           <div class="glass-card about-copy reveal">
-            <p>
-              I am a final-year <strong>B.E. Electrical and Electronics Engineering</strong> student at Mepco Schlenk Engineering College, Sivakasi (2023–2027), focused on embedded systems, industrial IoT, and smart energy.
+            <p class="about-lead">
+              Turning physical electrical constraints into working, measurable prototypes.
             </p>
             <p>
-              My work centers on turning physical engineering constraints into reliable prototypes — combining microcontrollers, sensor instrumentation, wireless telemetry, and applied Edge AI for energy disaggregation and automated control.
+              I am a final-year B.E. Electrical and Electronics Engineering student at Mepco Schlenk Engineering College, Sivakasi (2023–2027), focused on embedded systems, industrial IoT, and smart energy.
+            </p>
+            <p>
+              My work combines microcontroller firmware, sensor instrumentation, peer-to-peer wireless telemetry, and lightweight Edge AI for energy disaggregation and closed-loop control.
             </p>
           </div>
 
-          <div class="about-highlights reveal">
-            <div class="glass-card highlight-card">
+          <div class="about-highlights stagger-group">
+            <div class="glass-card highlight-card reveal">
               <div class="highlight-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9zM9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9zM9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
               </div>
               <div>
                 <h3>Embedded &amp; IoT Systems</h3>
                 <p>Dual-ESP32 firmware, ESP-NOW, MQTT/HTTP telemetry, RFID workflows, and closed-loop actuation.</p>
               </div>
             </div>
-            <div class="glass-card highlight-card">
+
+            <div class="glass-card highlight-card reveal">
               <div class="highlight-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
               </div>
               <div>
                 <h3>Smart Energy &amp; Edge AI</h3>
                 <p>Single-point NILM load disaggregation, RMS/power feature extraction, and time-series forecasting.</p>
               </div>
             </div>
-            <div class="glass-card highlight-card">
+
+            <div class="glass-card highlight-card reveal">
               <div class="highlight-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
               </div>
               <div>
                 <h3>Editorial &amp; Team Lead</h3>
@@ -180,47 +206,47 @@
       </div>
     </section>
 
-    <!-- Featured Projects -->
+    <!-- Featured Projects Bento -->
     <section class="section" id="projects">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-eyebrow">Featured Work</span>
-          <h2 class="section-title">Engineering Case Studies</h2>
-          <p class="section-subtitle">Concise summaries below — open any project for its system architecture, hardware/software stack, and implementation details.</p>
+          <span class="section-eyebrow">02 &mdash; Selected Work</span>
+          <h2 class="section-title">Engineering <em>Case Studies</em></h2>
+          <p class="section-subtitle">Concise architectural overviews — select any project to inspect its block diagram, hardware stack, and implementation workflow.</p>
         </div>
 
-        <div class="projects-grid">
-          <!-- Project 1: Ration ATM -->
-          <article class="glass-card glass-card--interactive project-card reveal">
+        <div class="bento-projects stagger-group">
+          <!-- Project 1: Ration ATM (Span 7) -->
+          <article class="glass-card glass-card--interactive project-card bento-span-7 reveal">
             <div class="project-visual" aria-hidden="true">
               <svg viewBox="0 0 360 130" fill="none">
-                <rect x="14" y="34" width="96" height="62" rx="10" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(56,189,248,0.08)"/>
+                <rect x="14" y="34" width="96" height="62" rx="10" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
                 <text x="62" y="61" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">MASTER ESP32</text>
-                <text x="62" y="77" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="8.5">RFID + Web UI</text>
+                <text x="62" y="77" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="Inter, sans-serif" font-size="8.5">RFID + Web UI</text>
 
-                <path d="M114 65h42" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="4 3"/>
-                <text x="135" y="55" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="8">ESP-NOW</text>
+                <path d="M114 65h42" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <text x="135" y="55" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="JetBrains Mono, monospace" font-size="8">ESP-NOW</text>
 
-                <rect x="160" y="34" width="96" height="62" rx="10" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(45,212,191,0.08)"/>
+                <rect x="160" y="34" width="96" height="62" rx="10" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
                 <text x="208" y="61" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">SLAVE ESP32</text>
-                <text x="208" y="77" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="8.5">HX711 + Servo</text>
+                <text x="208" y="77" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="Inter, sans-serif" font-size="8.5">HX711 + Servo</text>
 
-                <path d="M260 65h24" stroke="#2dd4bf" stroke-width="1.8"/>
-                <rect x="288" y="42" width="58" height="46" rx="8" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" fill="rgba(255,255,255,0.05)"/>
+                <path d="M260 65h24" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.5"/>
+                <rect x="288" y="42" width="58" height="46" rx="8" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.4" fill="rgba(255,255,255,0.06)"/>
                 <text x="317" y="63" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9">99.2%</text>
-                <text x="317" y="77" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="8">Accuracy</text>
+                <text x="317" y="77" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="Inter, sans-serif" font-size="8">Accuracy</text>
               </svg>
             </div>
             <div class="project-body">
               <div class="project-meta-row">
-                <span class="status-badge status-badge--done">Completed Mini-Project</span>
+                <span class="status-badge">Completed Mini-Project</span>
                 <span class="project-date">May 2025</span>
               </div>
               <h3 class="project-title">Intelligent Ration Distribution System (Ration ATM)</h3>
               <p class="project-summary">
                 Dual-ESP32 self-service dispensing prototype pairing MFRC522 RFID authentication and an embedded SPIFFS web dashboard with HX711 closed-loop servo weighing over ESP-NOW.
               </p>
-              <div class="project-metric">Reported Result: ~99.2% average weighing accuracy · 15–20s transaction time</div>
+              <div class="project-metric">Reported Result: ~99.2% average weighing accuracy &middot; 15–20s transaction time</div>
               <div class="tag-list">
                 <span class="tag">Dual ESP32</span>
                 <span class="tag">ESP-NOW</span>
@@ -232,109 +258,107 @@
             </div>
           </article>
 
-          <!-- Project 2: Edge-AI NILM -->
-          <article class="glass-card glass-card--interactive project-card reveal">
+          <!-- Project 2: Edge-AI NILM (Span 5 + Staggered Down) -->
+          <article class="glass-card glass-card--interactive project-card bento-span-5 bento-stagger-down reveal">
             <div class="project-visual" aria-hidden="true">
               <svg viewBox="0 0 360 130" fill="none">
-                <rect x="14" y="38" width="84" height="54" rx="10" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(56,189,248,0.08)"/>
+                <rect x="14" y="38" width="84" height="54" rx="10" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
                 <text x="56" y="62" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600">V/I SENSING</text>
-                <text x="56" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="8.5">Single-Point</text>
+                <text x="56" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="Inter, sans-serif" font-size="8.5">Single-Point</text>
 
-                <path d="M102 65h26" stroke="#38bdf8" stroke-width="1.8"/>
-                <rect x="132" y="38" width="96" height="54" rx="10" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(45,212,191,0.08)"/>
+                <path d="M102 65h26" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.5"/>
+                <rect x="132" y="38" width="96" height="54" rx="10" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
                 <text x="180" y="62" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600">EDGE-AI NILM</text>
-                <text x="180" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="8.5">RMS + Power ML</text>
+                <text x="180" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="Inter, sans-serif" font-size="8.5">RMS + Power ML</text>
 
-                <path d="M232 65h26" stroke="#2dd4bf" stroke-width="1.8"/>
-                <rect x="262" y="30" width="84" height="70" rx="10" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" fill="rgba(255,255,255,0.05)"/>
+                <path d="M232 65h26" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.5"/>
+                <rect x="262" y="30" width="84" height="70" rx="10" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.4" fill="rgba(255,255,255,0.06)"/>
                 <text x="304" y="55" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="8.5">APPLIANCES</text>
-                <text x="304" y="70" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="8">Load Breakdown</text>
-                <text x="304" y="84" text-anchor="middle" fill="#2dd4bf" font-family="Inter, sans-serif" font-size="8">&amp; Dashboard</text>
+                <text x="304" y="70" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="Inter, sans-serif" font-size="8">Load Breakdown</text>
+                <text x="304" y="84" text-anchor="middle" fill="currentColor" fill-opacity="0.85" font-family="Inter, sans-serif" font-size="8">&amp; Dashboard</text>
               </svg>
             </div>
             <div class="project-body">
               <div class="project-meta-row">
-                <span class="status-badge status-badge--done">Completed · Final-Year Project</span>
+                <span class="status-badge">Completed &middot; Final-Year</span>
                 <span class="project-date">2026</span>
               </div>
-              <h3 class="project-title">Edge-AI NILM for Appliance-Level Energy Disaggregation</h3>
+              <h3 class="project-title">Edge-AI NILM Energy Disaggregation</h3>
               <p class="project-summary">
-                Single-point energy-monitoring system estimating appliance activity and load contribution from aggregate voltage and current measurements using compact edge classification models.
+                Single-point energy monitoring estimating appliance activity from aggregate voltage and current signals via compact edge classification models.
               </p>
-              <div class="project-metric">Scope: Electrical feature extraction, local dataset &amp; compact ML inference</div>
+              <div class="project-metric">Scope: Electrical feature extraction, local dataset &amp; compact ML</div>
               <div class="tag-list">
                 <span class="tag">ESP32</span>
                 <span class="tag">V/I Sensing</span>
                 <span class="tag">Edge ML</span>
-                <span class="tag">Feature Extraction</span>
               </div>
               <a href="projects/edge-ai-nilm.html" class="project-link">View Case Study &rarr;</a>
             </div>
           </article>
 
-          <!-- Project 3: Smart Health RFID -->
-          <article class="glass-card glass-card--interactive project-card reveal">
+          <!-- Project 3: Smart Health RFID (Span 5) -->
+          <article class="glass-card glass-card--interactive project-card bento-span-5 reveal">
             <div class="project-visual" aria-hidden="true">
               <svg viewBox="0 0 360 130" fill="none">
-                <rect x="16" y="38" width="88" height="54" rx="10" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(56,189,248,0.08)"/>
+                <rect x="16" y="38" width="88" height="54" rx="10" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
                 <text x="60" y="62" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600">RFID + ESP32</text>
-                <text x="60" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="8.5">Patient Scan</text>
+                <text x="60" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="Inter, sans-serif" font-size="8.5">Patient Scan</text>
 
-                <path d="M108 65h36" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="4 3"/>
-                <text x="126" y="55" text-anchor="middle" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="7.5">HTTP/MQTT</text>
+                <path d="M108 65h36" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <text x="126" y="55" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="JetBrains Mono, monospace" font-size="7.5">HTTP/MQTT</text>
 
-                <rect x="148" y="38" width="92" height="54" rx="10" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(45,212,191,0.08)"/>
+                <rect x="148" y="38" width="92" height="54" rx="10" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
                 <text x="194" y="62" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600">BACKEND API</text>
-                <text x="194" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="8.5">History &amp; Queue</text>
+                <text x="194" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="Inter, sans-serif" font-size="8.5">History &amp; Queue</text>
 
-                <path d="M244 65h24" stroke="#2dd4bf" stroke-width="1.8"/>
-                <rect x="272" y="42" width="72" height="46" rx="8" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" fill="rgba(255,255,255,0.05)"/>
+                <path d="M244 65h24" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.5"/>
+                <rect x="272" y="42" width="72" height="46" rx="8" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.4" fill="rgba(255,255,255,0.06)"/>
                 <text x="308" y="63" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9">7th Place</text>
-                <text x="308" y="77" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="8">24h Hackathon</text>
+                <text x="308" y="77" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="Inter, sans-serif" font-size="8">24h Hackathon</text>
               </svg>
             </div>
             <div class="project-body">
               <div class="project-meta-row">
-                <span class="status-badge status-badge--done">Completed Prototype</span>
+                <span class="status-badge">Completed Prototype</span>
                 <span class="project-date">Jan – May 2025</span>
               </div>
-              <h3 class="project-title">RFID-Based Smart Health Monitoring &amp; Queue Management</h3>
+              <h3 class="project-title">Smart Health Monitoring &amp; Queue System</h3>
               <p class="project-summary">
-                Patient registration and clinical queue workflow connecting ESP32 RFID hardware to a backend service over HTTP/MQTT for rapid history lookup during live demos.
+                Patient registration and queue workflow linking ESP32 RFID hardware to a backend service via HTTP/MQTT for live history retrieval.
               </p>
               <div class="project-metric">Outcome: 7th Place at IEEE Hack the Horizon 24-Hour Hackathon</div>
               <div class="tag-list">
                 <span class="tag">ESP32</span>
                 <span class="tag">RFID</span>
                 <span class="tag">HTTP / MQTT</span>
-                <span class="tag">Database</span>
               </div>
               <a href="projects/smart-health-rfid.html" class="project-link">View Case Study &rarr;</a>
             </div>
           </article>
 
-          <!-- Project 4: Smart Grid Forecasting -->
-          <article class="glass-card glass-card--interactive project-card reveal">
+          <!-- Project 4: Smart Grid Forecasting (Span 7 + Staggered Down) -->
+          <article class="glass-card glass-card--interactive project-card bento-span-7 bento-stagger-down reveal">
             <div class="project-visual" aria-hidden="true">
               <svg viewBox="0 0 360 130" fill="none">
-                <rect x="16" y="38" width="90" height="54" rx="10" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(56,189,248,0.08)"/>
+                <rect x="16" y="38" width="90" height="54" rx="10" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
                 <text x="61" y="62" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600">LOAD DATA</text>
-                <text x="61" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="8.5">Time-Series</text>
+                <text x="61" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="Inter, sans-serif" font-size="8.5">Time-Series</text>
 
-                <path d="M110 65h28" stroke="#38bdf8" stroke-width="1.8"/>
-                <rect x="142" y="38" width="92" height="54" rx="10" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.5" fill="rgba(45,212,191,0.08)"/>
+                <path d="M110 65h28" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.5"/>
+                <rect x="142" y="38" width="92" height="54" rx="10" stroke="currentColor" stroke-opacity="0.38" stroke-width="1.4" fill="rgba(255,255,255,0.04)"/>
                 <text x="188" y="62" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="600">LSTM MODEL</text>
-                <text x="188" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="8.5">Demand Forecast</text>
+                <text x="188" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="Inter, sans-serif" font-size="8.5">Demand Forecast</text>
 
-                <path d="M238 65h26" stroke="#2dd4bf" stroke-width="1.8"/>
-                <rect x="268" y="38" width="76" height="54" rx="10" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.5" fill="rgba(255,255,255,0.05)"/>
+                <path d="M238 65h26" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.5"/>
+                <rect x="268" y="38" width="76" height="54" rx="10" stroke="currentColor" stroke-opacity="0.32" stroke-width="1.4" fill="rgba(255,255,255,0.06)"/>
                 <text x="306" y="62" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9">BALANCING</text>
-                <text x="306" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="Inter, sans-serif" font-size="8.5">Control Logic</text>
+                <text x="306" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.6" font-family="Inter, sans-serif" font-size="8.5">Control Logic</text>
               </svg>
             </div>
             <div class="project-body">
               <div class="project-meta-row">
-                <span class="status-badge status-badge--done">Completed Prototype</span>
+                <span class="status-badge">Completed Prototype</span>
                 <span class="project-date">Jul – Dec 2025</span>
               </div>
               <h3 class="project-title">Smart Grid Demand Forecasting &amp; Dynamic Load Balancing</h3>
@@ -355,18 +379,18 @@
       </div>
     </section>
 
-    <!-- Technical Capabilities -->
+    <!-- Capabilities Bento -->
     <section class="section" id="capabilities">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-eyebrow">Capabilities</span>
-          <h2 class="section-title">Core Engineering Stack</h2>
+          <span class="section-eyebrow">03 &mdash; Stack</span>
+          <h2 class="section-title">Technical <em>Capabilities</em></h2>
         </div>
 
-        <div class="capabilities-grid">
-          <div class="glass-card capability-card reveal">
+        <div class="bento-capabilities stagger-group">
+          <div class="glass-card capability-card cap-span-7 reveal">
             <h3 class="capability-title">Embedded &amp; Firmware</h3>
-            <p class="capability-note">Microcontroller system design, real-time peripheral interfacing, and wireless device telemetry.</p>
+            <p class="capability-note">Microcontroller system architecture, real-time sensor interfacing, and low-latency peer-to-peer wireless telemetry.</p>
             <div class="tag-list">
               <span class="tag">C / C++</span>
               <span class="tag">ESP32</span>
@@ -378,9 +402,9 @@
             </div>
           </div>
 
-          <div class="glass-card capability-card reveal">
+          <div class="glass-card capability-card cap-span-5 reveal">
             <h3 class="capability-title">Electrical &amp; Energy</h3>
-            <p class="capability-note">Core power engineering fundamentals paired with single-point measurement and energy monitoring.</p>
+            <p class="capability-note">Core power engineering paired with single-point measurement and monitoring.</p>
             <div class="tag-list">
               <span class="tag">Circuit Analysis</span>
               <span class="tag">Power Systems</span>
@@ -390,9 +414,9 @@
             </div>
           </div>
 
-          <div class="glass-card capability-card reveal">
+          <div class="glass-card capability-card cap-span-4 reveal">
             <h3 class="capability-title">Software &amp; Data</h3>
-            <p class="capability-note">Backend APIs, real-time dashboards, and persistent data retrieval for hardware prototypes.</p>
+            <p class="capability-note">Backend APIs, real-time dashboards, and persistent storage for prototypes.</p>
             <div class="tag-list">
               <span class="tag">Python (Working)</span>
               <span class="tag">SQL</span>
@@ -403,9 +427,9 @@
             </div>
           </div>
 
-          <div class="glass-card capability-card reveal">
+          <div class="glass-card capability-card cap-span-4 reveal">
             <h3 class="capability-title">Applied AI &amp; Edge ML</h3>
-            <p class="capability-note">Time-series forecasting and compact classification models grounded in electrical feature extraction.</p>
+            <p class="capability-note">Time-series forecasting and compact classifiers grounded in electrical features.</p>
             <div class="tag-list">
               <span class="tag">ML Fundamentals</span>
               <span class="tag">LSTM Forecasting</span>
@@ -414,9 +438,9 @@
             </div>
           </div>
 
-          <div class="glass-card capability-card capability-card--wide reveal">
-            <h3 class="capability-title">Engineering Tools &amp; Platforms</h3>
-            <p class="capability-note">Simulation, schematic capture, hardware prototyping, and collaborative version control.</p>
+          <div class="glass-card capability-card cap-span-4 reveal">
+            <h3 class="capability-title">Engineering Tools</h3>
+            <p class="capability-note">Simulation, schematic capture, hardware prototyping, and version control.</p>
             <div class="tag-list">
               <span class="tag">MATLAB</span>
               <span class="tag">KiCad</span>
@@ -430,21 +454,21 @@
       </div>
     </section>
 
-    <!-- Experience & Leadership -->
+    <!-- Experience & Leadership (Staggered Grid) -->
     <section class="section" id="experience">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-eyebrow">Experience &amp; Leadership</span>
-          <h2 class="section-title">Roles &amp; Contributions</h2>
+          <span class="section-eyebrow">04 &mdash; Experience</span>
+          <h2 class="section-title">Roles &amp; <em>Leadership</em></h2>
         </div>
 
-        <div class="experience-grid">
+        <div class="experience-grid stagger-group">
           <article class="glass-card exp-card reveal">
             <div class="exp-top">
               <h3 class="exp-role">Software Lead — Hackathon Teams</h3>
               <span class="exp-period">2024 – 2025</span>
             </div>
-            <div class="exp-org">Project-Based · IEEE &amp; Smart India Hackathon</div>
+            <div class="exp-org">Project-Based &middot; IEEE &amp; Smart India Hackathon</div>
             <p class="exp-summary">
               Owned backend architecture, ESP32 HTTP/MQTT telemetry, and hardware-software integration for rapid 24-hour and national hackathon builds.
             </p>
@@ -455,7 +479,7 @@
               <h3 class="exp-role">Chief Editor &amp; Designer</h3>
               <span class="exp-period">2024 – Present</span>
             </div>
-            <div class="exp-org">Campus Trails Magazine · Mepco Schlenk Engineering College</div>
+            <div class="exp-org">Campus Trails Magazine &middot; Mepco Schlenk Engineering College</div>
             <p class="exp-summary">
               Directing editorial planning, contributor coordination, and full print layout using Adobe InDesign, Illustrator, and Photoshop.
             </p>
@@ -477,7 +501,7 @@
               <h3 class="exp-role">NSS Student Volunteer</h3>
               <span class="exp-period">2023 – Present</span>
             </div>
-            <div class="exp-org">National Service Scheme · Mepco Schlenk Engineering College</div>
+            <div class="exp-org">National Service Scheme &middot; Mepco Schlenk Engineering College</div>
             <p class="exp-summary">
               Contributed to campus-led community outreach and social welfare drives alongside academic engineering work.
             </p>
@@ -486,25 +510,25 @@
       </div>
     </section>
 
-    <!-- Achievements, Education, Certifications & Industrial Exposure -->
+    <!-- Credentials Bento -->
     <section class="section" id="credentials">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-eyebrow">Credentials</span>
-          <h2 class="section-title">Achievements, Education &amp; Training</h2>
+          <span class="section-eyebrow">05 &mdash; Credentials</span>
+          <h2 class="section-title">Achievements, Education &amp; <em>Training</em></h2>
         </div>
 
-        <div class="credentials-grid">
-          <div class="glass-card credential-panel reveal">
+        <div class="bento-credentials stagger-group">
+          <div class="glass-card credential-panel cred-span-6 reveal">
             <h3 class="panel-heading">Hackathons &amp; Recognition</h3>
             <ul class="clean-list">
               <li class="clean-list-item">
                 <span class="item-title">Hack the Horizon 2024 — 7th Place</span>
-                <span class="item-meta">IEEE &amp; KPR College, Coimbatore · AI-Based Remote Health Monitoring</span>
+                <span class="item-meta">IEEE &amp; KPR College, Coimbatore &middot; AI-Based Remote Health Monitoring</span>
               </li>
               <li class="clean-list-item">
                 <span class="item-title">Smart India Hackathon 2024 — Top 30 of 250 Teams</span>
-                <span class="item-meta">Shortlisted · Non-Electrical Solar Tracking System</span>
+                <span class="item-meta">Shortlisted &middot; Non-Electrical Solar Tracking System</span>
               </li>
               <li class="clean-list-item">
                 <span class="item-title">Smart India Hackathon 2025 — Team Entry</span>
@@ -512,59 +536,59 @@
               </li>
               <li class="clean-list-item">
                 <span class="item-title">First Prize — Poster Making Competition</span>
-                <span class="item-meta">Fiesta Juniors'24 · Mepco Schlenk Engineering College</span>
+                <span class="item-meta">Fiesta Juniors'24 &middot; Mepco Schlenk Engineering College</span>
               </li>
             </ul>
           </div>
 
-          <div class="glass-card credential-panel reveal">
+          <div class="glass-card credential-panel cred-span-6 reveal">
             <h3 class="panel-heading">Education &amp; Verified Certifications</h3>
             <ul class="clean-list">
               <li class="clean-list-item">
-                <span class="item-mono">2023 – 2027 · GPA: 8.06 / 10</span>
+                <span class="item-mono">2023 – 2027 &middot; GPA: 8.06 / 10</span>
                 <span class="item-title">B.E. Electrical &amp; Electronics Engineering</span>
                 <span class="item-meta">Mepco Schlenk Engineering College, Sivakasi</span>
               </li>
               <li class="clean-list-item">
-                <span class="item-mono">2022 – 2023 · 81%</span>
+                <span class="item-mono">2022 – 2023 &middot; 81%</span>
                 <span class="item-title">Higher Secondary Education</span>
                 <span class="item-meta">Vivekanda Vidhyalaya Matric School, Kodaikanal</span>
               </li>
               <li class="clean-list-item">
                 <span class="item-title">Completed Courses &amp; Workshops (5)</span>
-                <span class="item-meta">5-Day AI Agents Intensive (Google &amp; Kaggle) · Joy of Computing using Python · SoC Design Implementation in FPGA Board · Fundamentals of PCB Design &amp; Technology · MATLAB for Engineering Applications</span>
+                <span class="item-meta">5-Day AI Agents Intensive (Google &amp; Kaggle) &middot; Joy of Computing using Python &middot; SoC Design Implementation in FPGA Board &middot; Fundamentals of PCB Design &amp; Technology &middot; MATLAB for Engineering Applications</span>
               </li>
             </ul>
           </div>
-        </div>
 
-        <div class="glass-card exposure-strip reveal">
-          <h3 class="panel-heading">Industrial Exposure</h3>
-          <div class="exposure-items">
-            <div class="exposure-item">
-              <h4>KEL, Mamala</h4>
-              <p>Kerala Electrical &amp; Allied Engineering Co. Ltd. — electrical equipment manufacturing and testing standards.</p>
-            </div>
-            <div class="exposure-item">
-              <h4>Traco Cable Company Ltd.</h4>
-              <p>Kerala — industrial-scale power cable manufacturing processes and material specifications.</p>
-            </div>
-            <div class="exposure-item">
-              <h4>Indian Rare Earths (IREL) Ltd.</h4>
-              <p>Aluva, Kochi — mineral processing operations and rare-earth industrial applications.</p>
+          <div class="glass-card credential-panel cred-span-12 reveal">
+            <h3 class="panel-heading">Industrial Exposure</h3>
+            <div class="exposure-items">
+              <div class="exposure-item">
+                <h4>KEL, Mamala</h4>
+                <p>Kerala Electrical &amp; Allied Engineering Co. Ltd. — electrical equipment manufacturing and testing standards.</p>
+              </div>
+              <div class="exposure-item">
+                <h4>Traco Cable Company Ltd.</h4>
+                <p>Kerala — industrial-scale power cable manufacturing processes and material specifications.</p>
+              </div>
+              <div class="exposure-item">
+                <h4>Indian Rare Earths (IREL) Ltd.</h4>
+                <p>Aluva, Kochi — mineral processing operations and rare-earth industrial applications.</p>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact -->
-    <section class="section" id="contact">
+    <!-- Full-Bleed Contact Band -->
+    <section class="section full-bleed-band" id="contact">
       <div class="container">
         <div class="glass-card contact-shell reveal">
           <div class="contact-copy">
-            <span class="section-eyebrow">Contact</span>
-            <h2 class="section-title">Let's Connect</h2>
+            <span class="section-eyebrow">06 &mdash; Contact</span>
+            <h2 class="section-title">Let's <em>Connect</em></h2>
             <p>
               Open to embedded systems, industrial IoT, and smart energy engineering roles, collaborations, and technical discussions.
             </p>
